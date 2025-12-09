@@ -1,0 +1,15 @@
+[
+    {
+      "kd_produk": "A001",
+      "nm_brg": "Kopi Bubuk 100g",
+      "hrg": "15000",
+      "ket_stok": "ada"
+    },
+    {
+      "kd_produk": "A002",
+      "nm_brg": "Gula Aren Premium",
+      "hrg": "12000",
+      "ket_stok": "habis"
+    }
+  ]
+  
